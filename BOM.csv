@@ -1,53 +1,54 @@
-name,type,quantity,unit_price,link,vendor,funding
-10uF 50V X7R 1210 (GRM32ER71H106KA12L),part,5,0.2929,https://www.lcsc.com/product-detail/C77102.html,LCSC,grant
-1uF 25V X5R 0402 (CL05A105KA5NQNC),part,100,0.0054,https://www.lcsc.com/product-detail/C52923.html,LCSC,grant
-4.7uF 16V X5R 0603 (CL10A475KO8NNNC),part,10,0.0139,https://www.lcsc.com/product-detail/C19666.html,LCSC,grant
-2.2uF 6.3V X5R 0402 (CL05A225MQ5NSNC),part,100,0.0050,https://www.lcsc.com/product-detail/C12530.html,LCSC,grant
-20pF 50V C0G 0402 (0402CG200J500NT),part,100,0.0019,https://www.lcsc.com/product-detail/C1554.html,LCSC,grant
-100nF 16V X7R 0402 (CL05B104KO5NNNC),part,100,0.0021,https://www.lcsc.com/product-detail/C1525.html,LCSC,grant
-12pF 50V C0G 0402 (0402CG120J500NT),part,100,0.0019,https://www.lcsc.com/product-detail/C1547.html,LCSC,grant
-100nF 50V X7R 0603 (CC0603KRX7R9BB104),part,100,0.0052,https://www.lcsc.com/product-detail/C14663.html,LCSC,grant
-10uF 10V X5R 0603 (CL10A106KP8NNNC),part,20,0.0114,https://www.lcsc.com/product-detail/C19702.html,LCSC,grant
-22uF 25V X5R 0805 (CL21A226MAQNNNE),part,20,0.0932,https://www.lcsc.com/product-detail/C45783.html,LCSC,grant
-B5819W Schottky 40V 1A (B5819W SL),part,20,0.0239,https://www.lcsc.com/product-detail/C8598.html,LCSC,grant
-LED blue 0402 (XL-1005UBC),part,50,0.0082,https://www.lcsc.com/product-detail/C22355736.html,LCSC,grant
-LED green 0402 (XL-1005UGC),part,50,0.0089,https://www.lcsc.com/product-detail/C965793.html,LCSC,grant
-LED red 0402 (XL-1005SURC),part,50,0.0085,https://www.lcsc.com/product-detail/C25503345.html,LCSC,grant
-Ferrite 600R@100MHz 0402 (BLM15AG601SN1D),part,100,0.0088,https://www.lcsc.com/product-detail/C76884.html,LCSC,grant
-USB-C receptacle 16P (USB4105-GF-A),part,2,1.0316,https://www.lcsc.com/product-detail/C3020560.html,LCSC,grant
-U.FL connector (U.FL-R-SMT-1(80)),part,5,0.1016,https://www.lcsc.com/product-detail/C88374.html,LCSC,grant
-JST GH 4P right angle (SM04B-GHS-TB(LF)(SN)),part,5,0.3085,https://www.lcsc.com/product-detail/C189895.html,LCSC,grant
-JST SH 8P right angle (SM08B-SRSS-TB(LF)(SN)),part,5,0.3144,https://www.lcsc.com/product-detail/C160407.html,LCSC,grant
-JST GH 6P right angle (SM06B-GHS-TB(LF)(SN)),part,5,0.2634,https://www.lcsc.com/product-detail/C133065.html,LCSC,grant
-JST SH 4P right angle (SM04B-SRSS-TB(LF)(SN)),part,5,0.2167,https://www.lcsc.com/product-detail/C160404.html,LCSC,grant
-microSD socket push-pull (1040310811),part,2,0.6743,https://www.lcsc.com/product-detail/C585350.html,LCSC,grant
-4.7uH 4x4 shielded inductor (ANR4018T4R7M),part,10,0.0469,https://www.lcsc.com/product-detail/C7427102.html,LCSC,grant
-2.0nH RF inductor 0402 (LQG15HS2N0S02D),part,50,0.0220,https://www.lcsc.com/product-detail/C18216.html,LCSC,grant
-10k 1% 0402 (0402WGF1002TCE),part,100,0.0010,https://www.lcsc.com/product-detail/C25744.html,LCSC,grant
-100R 1% 0402 (0402WGF1000TCE),part,100,0.0011,https://www.lcsc.com/product-detail/C25076.html,LCSC,grant
-24.9k 1% 0402 (0402WGF2492TCE),part,100,0.0013,https://www.lcsc.com/product-detail/C25874.html,LCSC,grant
-120R 1% 0402 (0402WGF1200TCE),part,100,0.0012,https://www.lcsc.com/product-detail/C25079.html,LCSC,grant
-47k 1% 0402 (0402WGF4702TCE),part,100,0.0017,https://www.lcsc.com/product-detail/C25792.html,LCSC,grant
-1k 1% 0402 (0402WGF1001TCE),part,100,0.0010,https://www.lcsc.com/product-detail/C11702.html,LCSC,grant
-100k 1% 0402 (0402WGF1003TCE),part,100,0.0010,https://www.lcsc.com/product-detail/C25741.html,LCSC,grant
-22.1k 1% 0402 (RC0402FR-0722K1L),part,100,0.0011,https://www.lcsc.com/product-detail/C163478.html,LCSC,grant
-5.1k 1% 0402 (0402WGF5101TCE),part,100,0.0008,https://www.lcsc.com/product-detail/C25905.html,LCSC,grant
-2.2k 1% 0402 (0402WGF2201TCE),part,100,0.0011,https://www.lcsc.com/product-detail/C25879.html,LCSC,grant
-Tactile switch PTS810 (PTS810SJG250SMTRLFS),part,5,0.3782,https://www.lcsc.com/product-detail/C221895.html,LCSC,grant
-STM32H743VIT6 MCU (STM32H743VIT6TR),part,2,12.1672,https://www.lcsc.com/product-detail/C5271084.html,LCSC,grant
-USBLC6-2SC6 USB ESD (USBLC6-2SC6),part,5,0.1750,https://www.lcsc.com/product-detail/C7519.html,LCSC,grant
-ESP32-S3FH4R2 WiFi/BLE MCU (ESP32-S3FH4R2),part,2,3.5120,https://www.lcsc.com/product-detail/C3013940.html,LCSC,grant
-BMI088 IMU (BMI088),part,2,6.2539,https://www.lcsc.com/product-detail/C194919.html,LCSC,grant
-ICM-42688-P IMU (ICM-42688-P),part,2,25.0414,https://www.lcsc.com/product-detail/C1850418.html,LCSC,grant
-MS5607-02BA03 barometer (pin compatible with MS5611) (MS560702BA03-50),part,2,4.2337,https://www.lcsc.com/product-detail/C97627.html,LCSC,grant
-TJA1051T/3 CAN transceiver (TJA1051T/3/1J),part,2,0.5479,https://www.lcsc.com/product-detail/C38695.html,LCSC,grant
-LMR33630B 36V 3A buck 1.4MHz (LMR33630BDDAR),part,2,1.0106,https://www.lcsc.com/product-detail/C544370.html,LCSC,grant
-TLV62569 2A buck (TLV62569DBVR),part,5,0.0658,https://www.lcsc.com/product-detail/C141836.html,LCSC,grant
-TLV75533 3.3V 500mA LDO (TLV75533PDBVR),part,5,0.1230,https://www.lcsc.com/product-detail/C404027.html,LCSC,grant
-8MHz crystal 12pF 3225 (TAXM8M4RFDCET2T),part,5,0.1634,https://www.lcsc.com/product-detail/C403948.html,LCSC,grant
-40MHz crystal 9pF 2016 (HY40MSMD2016DA1R30),part,5,0.1406,https://www.lcsc.com/product-detail/C7275074.html,LCSC,grant
-2.2uH 1.5A 2520 inductor (WPN252010H2R2MT),part,5,0.1200,https://www.lcsc.com/product-detail/C97031.html,LCSC,grant
-"6 layer PCB, 36x36 mm, ENIG, white mask, 5 pcs",pcb,1,119.62,https://jlcpcb.com/quote,JLCPCB,grant
-"PCB assembly, both sides, 2 boards (setup and loading)",fee,1,50.00,https://jlcpcb.com/quote,JLCPCB,grant
-JLCPCB extended part fees,fee,1,90.00,https://jlcpcb.com/parts,JLCPCB,grant
-DHL shipping to India,shipping,1,30.00,https://jlcpcb.com,DHL,grant
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+10uF 50V X7R 1210 (GRM32ER71H106KA12L),Part,5,0.2929,1.4645,https://www.lcsc.com/product-detail/C77102.html,LCSC,Grant,
+1uF 25V X5R 0402 (CL05A105KA5NQNC),Part,100,0.0054,0.5400,https://www.lcsc.com/product-detail/C52923.html,LCSC,Grant,
+4.7uF 16V X5R 0603 (CL10A475KO8NNNC),Part,10,0.0139,0.1390,https://www.lcsc.com/product-detail/C19666.html,LCSC,Grant,
+2.2uF 6.3V X5R 0402 (CL05A225MQ5NSNC),Part,100,0.0050,0.5000,https://www.lcsc.com/product-detail/C12530.html,LCSC,Grant,
+20pF 50V C0G 0402 (0402CG200J500NT),Part,100,0.0019,0.1900,https://www.lcsc.com/product-detail/C1554.html,LCSC,Grant,
+100nF 16V X7R 0402 (CL05B104KO5NNNC),Part,100,0.0021,0.2100,https://www.lcsc.com/product-detail/C1525.html,LCSC,Grant,
+12pF 50V C0G 0402 (0402CG120J500NT),Part,100,0.0019,0.1900,https://www.lcsc.com/product-detail/C1547.html,LCSC,Grant,
+100nF 50V X7R 0603 (CC0603KRX7R9BB104),Part,100,0.0052,0.5200,https://www.lcsc.com/product-detail/C14663.html,LCSC,Grant,
+10uF 10V X5R 0603 (CL10A106KP8NNNC),Part,20,0.0114,0.2280,https://www.lcsc.com/product-detail/C19702.html,LCSC,Grant,
+22uF 25V X5R 0805 (CL21A226MAQNNNE),Part,20,0.0932,1.8640,https://www.lcsc.com/product-detail/C45783.html,LCSC,Grant,
+B5819W Schottky 40V 1A (B5819W SL),Part,20,0.0239,0.4780,https://www.lcsc.com/product-detail/C8598.html,LCSC,Grant,
+LED blue 0402 (XL-1005UBC),Part,50,0.0082,0.4100,https://www.lcsc.com/product-detail/C22355736.html,LCSC,Grant,
+LED green 0402 (XL-1005UGC),Part,50,0.0089,0.4450,https://www.lcsc.com/product-detail/C965793.html,LCSC,Grant,
+LED red 0402 (XL-1005SURC),Part,50,0.0085,0.4250,https://www.lcsc.com/product-detail/C25503345.html,LCSC,Grant,
+Ferrite 600R@100MHz 0402 (BLM15AG601SN1D),Part,100,0.0088,0.8800,https://www.lcsc.com/product-detail/C76884.html,LCSC,Grant,
+USB-C receptacle 16P (USB4105-GF-A),Part,2,1.0316,2.0632,https://www.lcsc.com/product-detail/C3020560.html,LCSC,Grant,
+U.FL connector (U.FL-R-SMT-1(80)),Part,5,0.1016,0.5080,https://www.lcsc.com/product-detail/C88374.html,LCSC,Grant,
+JST GH 4P right angle (SM04B-GHS-TB(LF)(SN)),Part,5,0.3085,1.5425,https://www.lcsc.com/product-detail/C189895.html,LCSC,Grant,
+JST SH 8P right angle (SM08B-SRSS-TB(LF)(SN)),Part,5,0.3144,1.5720,https://www.lcsc.com/product-detail/C160407.html,LCSC,Grant,
+JST GH 6P right angle (SM06B-GHS-TB(LF)(SN)),Part,5,0.2634,1.3170,https://www.lcsc.com/product-detail/C133065.html,LCSC,Grant,
+JST SH 4P right angle (SM04B-SRSS-TB(LF)(SN)),Part,5,0.2167,1.0835,https://www.lcsc.com/product-detail/C160404.html,LCSC,Grant,
+microSD socket push-pull (1040310811),Part,2,0.6743,1.3486,https://www.lcsc.com/product-detail/C585350.html,LCSC,Grant,
+4.7uH 4x4 shielded inductor (ANR4018T4R7M),Part,10,0.0469,0.4690,https://www.lcsc.com/product-detail/C7427102.html,LCSC,Grant,
+2.0nH RF inductor 0402 (LQG15HS2N0S02D),Part,50,0.0220,1.1000,https://www.lcsc.com/product-detail/C18216.html,LCSC,Grant,
+10k 1% 0402 (0402WGF1002TCE),Part,100,0.0010,0.1000,https://www.lcsc.com/product-detail/C25744.html,LCSC,Grant,
+100R 1% 0402 (0402WGF1000TCE),Part,100,0.0011,0.1100,https://www.lcsc.com/product-detail/C25076.html,LCSC,Grant,
+24.9k 1% 0402 (0402WGF2492TCE),Part,100,0.0013,0.1300,https://www.lcsc.com/product-detail/C25874.html,LCSC,Grant,
+120R 1% 0402 (0402WGF1200TCE),Part,100,0.0012,0.1200,https://www.lcsc.com/product-detail/C25079.html,LCSC,Grant,
+47k 1% 0402 (0402WGF4702TCE),Part,100,0.0017,0.1700,https://www.lcsc.com/product-detail/C25792.html,LCSC,Grant,
+1k 1% 0402 (0402WGF1001TCE),Part,100,0.0010,0.1000,https://www.lcsc.com/product-detail/C11702.html,LCSC,Grant,
+100k 1% 0402 (0402WGF1003TCE),Part,100,0.0010,0.1000,https://www.lcsc.com/product-detail/C25741.html,LCSC,Grant,
+22.1k 1% 0402 (RC0402FR-0722K1L),Part,100,0.0011,0.1100,https://www.lcsc.com/product-detail/C163478.html,LCSC,Grant,
+5.1k 1% 0402 (0402WGF5101TCE),Part,100,0.0008,0.0800,https://www.lcsc.com/product-detail/C25905.html,LCSC,Grant,
+2.2k 1% 0402 (0402WGF2201TCE),Part,100,0.0011,0.1100,https://www.lcsc.com/product-detail/C25879.html,LCSC,Grant,
+Tactile switch PTS810 (PTS810SJG250SMTRLFS),Part,5,0.3782,1.8910,https://www.lcsc.com/product-detail/C221895.html,LCSC,Grant,
+STM32H743VIT6 MCU (STM32H743VIT6TR),Part,2,12.1672,24.3344,https://www.lcsc.com/product-detail/C5271084.html,LCSC,Grant,
+USBLC6-2SC6 USB ESD (USBLC6-2SC6),Part,5,0.1750,0.8750,https://www.lcsc.com/product-detail/C7519.html,LCSC,Grant,
+ESP32-S3FH4R2 WiFi/BLE MCU (ESP32-S3FH4R2),Part,2,3.5120,7.0240,https://www.lcsc.com/product-detail/C3013940.html,LCSC,Grant,
+BMI088 IMU (BMI088),Part,2,6.2539,12.5078,https://www.lcsc.com/product-detail/C194919.html,LCSC,Grant,
+ICM-42688-P IMU (ICM-42688-P),Part,2,25.0414,50.0828,https://www.lcsc.com/product-detail/C1850418.html,LCSC,Grant,
+MS5607-02BA03 barometer (pin compatible with MS5611) (MS560702BA03-50),Part,2,4.2337,8.4674,https://www.lcsc.com/product-detail/C97627.html,LCSC,Grant,
+TJA1051T/3 CAN transceiver (TJA1051T/3/1J),Part,2,0.5479,1.0958,https://www.lcsc.com/product-detail/C38695.html,LCSC,Grant,
+LMR33630B 36V 3A buck 1.4MHz (LMR33630BDDAR),Part,2,1.0106,2.0212,https://www.lcsc.com/product-detail/C544370.html,LCSC,Grant,
+TLV62569 2A buck (TLV62569DBVR),Part,5,0.0658,0.3290,https://www.lcsc.com/product-detail/C141836.html,LCSC,Grant,
+TLV75533 3.3V 500mA LDO (TLV75533PDBVR),Part,5,0.1230,0.6150,https://www.lcsc.com/product-detail/C404027.html,LCSC,Grant,
+8MHz crystal 12pF 3225 (TAXM8M4RFDCET2T),Part,5,0.1634,0.8170,https://www.lcsc.com/product-detail/C403948.html,LCSC,Grant,
+40MHz crystal 9pF 2016 (HY40MSMD2016DA1R30),Part,5,0.1406,0.7030,https://www.lcsc.com/product-detail/C7275074.html,LCSC,Grant,
+2.2uH 1.5A 2520 inductor (WPN252010H2R2MT),Part,5,0.1200,0.6000,https://www.lcsc.com/product-detail/C97031.html,LCSC,Grant,
+"6 layer PCB, 36x36 mm, ENIG, white mask, 5 pcs",PCB,1,119.62,119.6200,https://jlcpcb.com/quote,JLCPCB,Grant,
+"PCB assembly, both sides, 2 boards (setup and loading)",Tax or fee,1,50.00,50.0000,https://jlcpcb.com/quote,JLCPCB,Grant,
+JLCPCB extended part fees,Tax or fee,1,90.00,90.0000,https://jlcpcb.com/parts,JLCPCB,Grant,
+DHL shipping to India,Shipping,1,30.00,30.0000,https://jlcpcb.com,DHL,Grant,
+Total,,,,421.6007,,,,
