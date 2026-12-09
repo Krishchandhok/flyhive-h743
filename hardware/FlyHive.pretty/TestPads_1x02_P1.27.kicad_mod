@@ -1,0 +1,7 @@
+(footprint "TestPads_1x02_P1.27" (version 20240108) (generator "flyhive") (layer "F.Cu") (attr smd)
+  (property "Reference" "REF**" (at 0 -1.35 0) (layer "F.SilkS") (effects (font (size 0.6 0.6) (thickness 0.12))))
+  (property "Value" "TestPads_1x02_P1.27" (at 0 1.35 0) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness 0.1))))
+  (pad "1" smd rect (at -0.635 0) (size 0.9 0.9) (layers "F.Cu" "F.Mask"))
+  (pad "2" smd circle (at 0.635 0) (size 0.9 0.9) (layers "F.Cu" "F.Mask"))
+  (fp_rect (start -1.335 -0.700) (end 1.335 0.700) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+)
